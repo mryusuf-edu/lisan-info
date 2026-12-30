@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Privacy for Lisan · Chrome extension</title>
+<style>
+:root{color:#173633;background:#f5f7f2;font:16px/1.6 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0 auto;max-width:47rem;padding:clamp(1rem,5vw,3rem)}
+header{display:flex;gap:.7rem;align-items:center;color:#116556;font-weight:650}
+header span{font-size:.86rem;font-weight:500}
+h1{font:400 clamp(2rem,6vw,3rem)/1.13 Georgia,serif;letter-spacing:-.035em;margin:1.5rem 0 .8rem}
+h2{margin:1.8rem 0 .5rem;font-size:1.25rem;line-height:1.3;color:#104f44}
+p,li{margin:.7rem 0;overflow-wrap:anywhere}
+a{color:#0b6453;text-underline-offset:.19rem}a:focus-visible{outline:3px solid #aa6601;outline-offset:3px}
+ul{padding-inline-start:1.35rem}
+.lead{background:#fff;border:1px solid #d2dfd9;border-radius:1rem;padding:1rem 1.2rem;margin:1.25rem 0}
+footer{border-top:1px solid #d2dfd9;padding-top:1rem;margin-top:2rem;font-size:.9rem;color:#455d59}
+</style>
+</head>
+<body>
+<header>Lisan <span>Chrome extension · v1.0</span></header>
+<main>
+<h1>Privacy for Lisan</h1>
+<p class="lead">Lisan translates between Arabic and English on your device. It does not send your selections, notes, browsing activity, captions or audio to the developer or a cloud translation service. You do not need a Lisan account.</p>
+
+<h2>When you read a page</h2>
+<p>Choose <strong>Agree and enable Lisan</strong> during setup to turn on page features. If you choose <strong>Not now</strong>, Lisan stays inactive. After setup, disable or remove Lisan in Chrome to stop it from accessing pages.</p>
+<p>On ordinary web pages, Lisan checks for selected text so it can show its translation button. It checks the page title and parts of the address for signs of Qur’anic material that may need a verified source. This check can miss material or flag ordinary text. Lisan does not keep a log of the sites you visit.</p>
+<p>You can translate selected text, or type or paste a passage into Lisan. Opening Lisan may bring in the current selection. Automatic translation of eligible selections is optional and off by default. If you enable it, recent translations may also be saved. You can change these choices in Settings.</p>
+
+<h2>When you study a video</h2>
+<ul>
+<li>Lisan checks whether the active tab is a YouTube watch page. Connecting checks the video address and title. Versions with player controls also check playback position so you can follow along.</li>
+<li>In versions that offer <strong>Read CC</strong>, if you choose it, Lisan reads the visible caption text from the player. If your version offers a local caption file option and you select a file, Lisan reads it on your device.</li>
+<li><strong>Listen</strong> captures the audio of the selected tab, including ads and any other sounds in it. Lisan transcribes the audio locally. It does not record your microphone or save an audio file. Pausing the player keeps the audio connection open. Choose <strong>Stop</strong> or return to <strong>Text</strong> to end the session.</li>
+<li>Recent video lines are temporary. When saving a meaning you can also keep a bilingual example with its video ID and replay time, if available. The line and video option is off by default in the Store beta. Select it to include this information. Opening a saved video link takes you to YouTube.</li>
+</ul>
+
+<h2>What stays in your Chrome profile</h2>
+<p>You can turn history off before enabling Lisan or later in Settings. When history is enabled, Lisan keeps up to 30 recent text translations, including the original passages. Older entries drop off as you translate more. Clear history to remove those entries. Turning history off stops new entries.</p>
+<p>Bookmarks, vocabulary, saved roots, examples, notes, collections, review progress and saved word-match reports stay in this profile until you delete them or remove Lisan. Examples can include the original passage. A report can include your note and the sentence pair you choose. Saving a report does not send it to anyone.</p>
+<p>Use History, Bookmarks, My Vocabulary and My reports to manage those records separately. Open Saved in the video reader to delete a saved root. Clearing history leaves saved items in place. Lisan encrypts your saved study records and translation history using a key kept in this Chrome profile. Losing the key can make the records unreadable. Preferences are stored locally without that encryption. Lisan does not sync records to your other devices. If you copy text, your operating system manages the clipboard and may sync it according to your device settings. Anyone with access to your open browser profile may be able to see them. Avoid pasting confidential material or using a shared profile for private work.</p>
+
+<h2>What connects to the internet</h2>
+<p>Chrome may connect to Google to install or update the extension and download language resources. Watching YouTube, opening a link or contacting support uses the corresponding service. Those services have their own privacy terms. Read-aloud uses available local voices. Lisan does not run third-party advertising or analytics.</p>
+
+<p>The public Lisan website and privacy page are hosted on GitHub Pages. When you visit them online, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub logs your IP address for security</a>. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. The copy of this policy inside Lisan opens locally.</p>
+
+<h2>Limited use</h2>
+<p>Lisan uses the information it accesses only to translate material you choose and help you study it. Its use and transfer of data obtained through Chrome APIs follow the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq#limited-use">Chrome Web Store User Data Policy, including the Limited Use requirements</a>. Lisan does not sell or share your data for advertising, profiling, credit decisions or model training. The developer cannot read your local records through Lisan.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions during testing, contact the person who invited you or use the developer contact on Lisan’s Chrome Web Store listing when available. If you send feedback, share only what you want the recipient to see. A short description is usually enough.</p>
+</main>
+<footer>Applies to the Chrome edition of Lisan v1.0 · December 30, 2026</footer>
+</body>
+</html>
