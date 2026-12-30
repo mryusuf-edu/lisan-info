@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Lisan · Learn Arabic, word by word</title>
+<style>
+:root{font:17px/1.6 system-ui,sans-serif;background:#f8f8f1;color:#183b35}
+*{box-sizing:border-box}body{margin:0 auto;width:min(70rem,90%);min-height:100svh;display:flex;flex-direction:column}
+header,footer{display:flex;justify-content:space-between;align-items:center;padding:1.6rem 0;gap:1rem;flex-wrap:wrap}
+b{display:flex;gap:.65rem;align-items:center;color:#116556;font-weight:650;font-size:1.4rem}
+svg{width:2rem;height:2rem}header{border-bottom:1px solid #d4ddd4}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;flex:1;padding:clamp(3rem,11vh,7rem) 0}
+h1{font:normal clamp(2.55rem,5.5vw,4.4rem)/1.07 Georgia,serif;letter-spacing:-.046em;margin:0}
+em,a{color:#116556}p{max-width:28rem;margin:1.3rem 0 0;color:#405b55}
+aside{padding:clamp(1rem,3vw,2.7rem);background:white;border:1px solid #d5e2d8;border-radius:1.4rem;text-align:center;box-shadow:0 18px 55px #19443f0a}
+[lang=ar]{font:normal clamp(1.7rem,3vw,2.75rem)/2.2 "Geeza Pro",Arial,sans-serif}
+.en{font:normal clamp(1.35rem,2vw,1.8rem)/1.45 Georgia,serif;margin:.65rem 0 1.4rem}
+.who{color:#135e54}.verb{color:#82450d}.what{color:#545291}
+small,footer{font-size:.84rem;color:#47655c}footer{border-top:1px solid #d4ddd4}a{text-underline-offset:.23em}
+a:focus-visible{outline:3px solid #a4660d;outline-offset:.25rem}
+@media(max-width:850px){main{grid-template-columns:1fr;gap:2.3rem;margin:auto;padding:2.65rem 0}footer,header{padding:1.2rem 0}b{font-size:1.2rem}aside{padding:1.6rem .9rem}}
+</style>
+</head>
+<body>
+<header><b><svg aria-hidden="true" viewBox="0 0 64 64"><rect width="64" height="64" rx="18" fill="#116556"/><path d="M15 17h6v26h22v6H15zM29 32h8c5 0 7-2 7-7V13h6v13q0 12-13 12h-8z" fill="#f6f4df"/><path d="M33 15l6 6-6 6-6-6z" fill="#edbe72"/></svg>Lisan</b><small>Chrome extension · Beta</small></header>
+<main>
+<section><h1>Learn Arabic,<br><em>word by word.</em></h1>
+<p>Highlight a sentence on a web page, paste a passage or follow a video in the side panel. See which Arabic and English words go together, then save the meanings you want to practice.</p>
+<p><small>Translation runs on your device. No Lisan account needed.</small></p></section>
+<aside aria-label="Example sentence and translation">
+<div lang="ar" dir="rtl"><span class="verb">فَتَحَ</span> <span class="who">الْمُعَلِّمُ</span> <span class="what">النَّافِذَةَ.</span></div>
+<div class="en"><span class="who">The teacher</span> <span class="verb">opened</span> <span class="what">the window.</span></div>
+<small>Notice how the verb comes first in Arabic here.</small>
+</aside>
+</main>
+<footer><span>Private beta for desktop Chrome</span><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
